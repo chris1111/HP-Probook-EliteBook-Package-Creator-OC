@@ -1,6 +1,8 @@
 #### HP-Probook-EliteBook-Package-Creator-OC: ```List Update ⬇︎ ```
 
  ```
+- Update 05 Dec 2026 Reset Bluetooth NVRAM through OpenCore
+
 - Update 29 Oct 2026 Point OCLP download to 3.0.0-Nightly release
 
 - Update 25 Oct 2026 Update OpenCore 1.0.9, Update VoodooPS2Controller-2.3.8

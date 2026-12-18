@@ -1,6 +1,8 @@
 #### HP-Probook-EliteBook-Package-Creator-OC: ```List Update ⬇︎ ```
 
  ```
+- Update 13 Dec 2026 Update OpenCore 1.0.9. Add IOAudioHDA.kext.
+
 - Update 05 Dec 2026 Reset Bluetooth NVRAM through OpenCore
 
 - Update 29 Oct 2026 Point OCLP download to 3.0.0-Nightly release
